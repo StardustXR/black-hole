@@ -11,24 +11,24 @@ tracing = "0.1.41"
 tracing-subscriber = { version = "0.3.19", features = ["tracing"] }
 
 [dependencies.gluon-ipc]
-version="0.1.1"
+version="0.2.0"
 # git = "https://github.com/technobaboo/gluon"
 
 [dependencies.stardust-xr-fusion]
-version="0.53.0-rc.1"
+version="0.53.0-rc.2"
 # git = "https://github.com/StardustXR/core"
 
 [dependencies.stardust-xr-asteroids]
-version="0.53.0-rc.1"
+version="0.53.0-rc.2"
 # path = "../../asteroids2"
-git = "https://github.com/StardustXR/asteroids"
+# git = "https://github.com/StardustXR/asteroids"
 
-[patch.crates-io.stardust-xr-protocol]
-git = "https://github.com/StardustXR/core"
+# [patch.crates-io.stardust-xr-protocol]
+# git = "https://github.com/StardustXR/core"
 # path = "../../core/protocol"
 
-[patch.crates-io.stardust-xr-fusion]
-git = "https://github.com/StardustXR/core"
+# [patch.crates-io.stardust-xr-fusion]
+# git = "https://github.com/StardustXR/core"
 # path = "../../core/fusion"
 
 # [patch.crates-io.stardust-xr-molecules]
